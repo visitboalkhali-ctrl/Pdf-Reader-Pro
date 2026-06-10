@@ -1,0 +1,6 @@
+{
+  "name": "PDF Reader Pro",
+  "description": "A beautiful, premium, and feature-rich Material Design 3 PDF Reader application with auto-scan, favorites, notes, highlights, bookmarks, folder view, and a storage analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
